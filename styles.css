@@ -1,0 +1,69 @@
+body {
+  overflow: hidden;
+  margin: 0;
+  max-height: 100vh;
+  padding: 14px 12px;
+  font-family: Georgia, 'Times New Roman', Times, serif, 'Times New Roman', Times, serif;
+  color: white;
+  box-sizing: border-box;
+  background: url(fondo.jpg) center/cover fixed;
+}
+
+.contenedor {
+  max-width: 850px;
+  margin: 15px auto;
+  padding: 28px;
+  background: rgba(0, 0, 0, 0.61);
+  border: 1px solid rgba(0, 255, 255, 0.438);
+  border-radius: 14px;
+}
+
+h1 {
+  margin: 0;
+  color: white;
+  text-align: center;
+}
+
+h2 {
+  margin: 0;
+  color: white;
+}
+
+img {
+  width: 100%;
+  height: 180px;
+  border-radius: 9px;
+  margin: 20px 0;
+  object-fit: cover;
+}
+
+p {
+  font-size: 10px;
+  line-height: 24px;
+}
+
+a {
+  margin-top: 24px;
+  display: block;
+  padding: 14px 18px;
+  border-radius: 8px;
+  background: rgb(47, 47, 47);
+  color: white;
+  text-align: center;
+  border: 1px solid grey;
+}
+
+
+.etiqueta {
+  color: grey;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+footer {
+  margin-top: 25px;
+  text-align: center;
+  color: grey;
+  font-size: 15px;
+}
