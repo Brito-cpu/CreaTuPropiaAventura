@@ -1,0 +1,2 @@
+# CreaTuPropiaAventura
+Genero Horror/Terror
